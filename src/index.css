@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --color-gold: #C89B3C;
+    --color-gold-hover: #B3862B;
+    --color-cream: #FAF7F2;
+    --color-dark: #161616;
+    --color-dark-surface: #111111;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: #1A1A1A;
+    background-color: #FAF7F2;
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+.container-vogue {
+  width: min(100% - 2.5rem, 84rem);
+  margin-inline: auto;
+}
+
+/* Custom Vogue Buttons */
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #C89B3C;
+  color: #FFFFFF;
+  font-size: 0.825rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.65rem 1.4rem;
+  border-radius: 9999px;
+  transition: all 200ms ease;
+  border: 1px solid transparent;
+}
+
+.btn-gold:hover:not(:disabled) {
+  background-color: #B3862B;
+  box-shadow: 0 4px 12px rgba(200, 155, 60, 0.25);
+  transform: translateY(-1px);
+}
+
+.btn-gold-square {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background-color: #C89B3C;
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 0.55rem 0.9rem;
+  border-radius: 4px;
+  transition: all 180ms ease;
+  border: 1px solid transparent;
+}
+
+.btn-gold-square:hover:not(:disabled) {
+  background-color: #B3862B;
+}
+
+.btn-outline-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 0.55rem 0.9rem;
+  border-radius: 4px;
+  border: 1px solid #D8D2C7;
+  transition: all 180ms ease;
+}
+
+.btn-outline-dark:hover:not(:disabled) {
+  background-color: #FAF7F2;
+  border-color: #1A1A1A;
+}
+
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: #FFFFFF;
+  font-size: 0.825rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.65rem 1.4rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transition: all 200ms ease;
+}
+
+.btn-outline-gold:hover:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #FFFFFF;
+}
+
+/* Luxury card */
+.card-vogue {
+  background: #FFFFFF;
+  border: 1px solid #EBE6DF;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+.card-vogue:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.06);
+}
+
+/* Category card strip in image */
+.cat-tag-strip {
+  background: #FFFFFF;
+  border-left: 1px solid #EBE6DF;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0.75rem;
+}
+
+.input-vogue {
+  width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid #D8D2C7;
+  border-radius: 4px;
+  background: #FFFFFF;
+  padding: 0.65rem 0.9rem;
+  color: #1A1A1A;
+  font-size: 0.875rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.input-vogue:focus {
+  border-color: #C89B3C;
+  outline: 2px solid rgba(200, 155, 60, 0.2);
+  outline-offset: 1px;
+}
+
+/* Badge tags like in the image */
+.tag-badge {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border-radius: 2px;
+}
+
+.tag-new {
+  background-color: #161616;
+  color: #FFFFFF;
+}
+
+.tag-sale {
+  background-color: #DC2626;
+  color: #FFFFFF;
+}
+
+.tag-hot {
+  background-color: #C89B3C;
+  color: #FFFFFF;
+}
