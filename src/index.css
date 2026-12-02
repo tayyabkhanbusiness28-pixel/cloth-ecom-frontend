@@ -181,3 +181,222 @@
   background-color: #C89B3C;
   color: #FFFFFF;
 }
+
+/* 3D Neumorphic Login UI */
+.neumorphic-page {
+  background-color: #e0e5ec;
+  color: #2d3748;
+  font-family: var(--font-sans);
+}
+
+.neumorphic {
+  background: #e0e5ec;
+  border-radius: 20px;
+  box-shadow: 10px 10px 20px #a3b1c6, -10px -10px 20px #ffffff;
+}
+
+.neumorphic-inset {
+  background: #e0e5ec;
+  border-radius: 20px;
+  box-shadow: inset 6px 6px 12px #a3b1c6, inset -6px -6px 12px #ffffff;
+}
+
+.neumorphic-input {
+  width: 100%;
+  background: #e0e5ec;
+  border: none;
+  border-radius: 20px;
+  padding: 0.85rem 1.25rem;
+  font-size: 0.875rem;
+  color: #2d3748;
+  box-shadow: 6px 6px 12px #a3b1c6, -6px -6px 12px #ffffff;
+  outline: none;
+  transition: box-shadow 200ms ease, transform 150ms ease;
+}
+
+.neumorphic-input::placeholder {
+  color: #718096;
+}
+
+.neumorphic-input:focus {
+  box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+}
+
+.neumorphic-button {
+  background: #e0e5ec;
+  border: none;
+  border-radius: 20px;
+  padding: 0.75rem 2.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #2d3748;
+  box-shadow: 6px 6px 12px #a3b1c6, -6px -6px 12px #ffffff;
+  cursor: pointer;
+  transition: box-shadow 180ms ease, transform 150ms ease, color 150ms ease;
+}
+
+.neumorphic-button:hover:not(:disabled) {
+  color: #111827;
+  transform: translateY(-1px);
+}
+
+.neumorphic-button:active:not(:disabled) {
+  box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+  transform: translateY(0);
+}
+
+.neumorphic-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Folio Tactile Paper, Espresso Leather & Legal Pad Admin Theme */
+.folio-desk {
+  background: radial-gradient(circle at 20% 0%, #f5f2ea 0%, #eae5d9 55%, #ded8ca 100%);
+  color: #261c17;
+}
+
+.folio-leather {
+  background: linear-gradient(180deg, #4b3224 0%, #382319 55%, #2a1911 100%);
+  box-shadow: inset -1px 0 0 rgba(255, 236, 210, 0.08), 8px 0 24px -10px rgba(34, 18, 10, 0.35);
+}
+
+.folio-paper {
+  background-color: #faf7ef;
+  border: 1px solid #dad3c5;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(42, 28, 18, 0.05), 0 10px 24px -14px rgba(42, 28, 18, 0.12);
+}
+
+.folio-pad-header {
+  background: linear-gradient(180deg, #4a3123 0%, #311f16 100%);
+  border-bottom: 3px solid #22140d;
+}
+
+.folio-legal-pad {
+  background-color: #faeb96;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 43px,
+    rgba(174, 142, 58, 0.28) 43px,
+    rgba(174, 142, 58, 0.28) 44px
+  );
+  border: 1px solid #d6c26c;
+  box-shadow: 0 12px 26px -12px rgba(45, 29, 14, 0.24), inset 0 2px 6px rgba(130, 100, 20, 0.08);
+}
+
+.folio-sticky-blue {
+  background: linear-gradient(180deg, #e1eef9 0%, #d3e5f5 100%);
+  border: 1px solid #bfd5ea;
+  box-shadow: 0 8px 18px -8px rgba(35, 55, 80, 0.22);
+}
+
+.folio-sticky-pink {
+  background: linear-gradient(180deg, #fae0e3 0%, #f4cfd4 100%);
+  border: 1px solid #e6bec4;
+  box-shadow: 0 8px 18px -8px rgba(90, 35, 45, 0.2);
+}
+
+.folio-tape {
+  background: rgba(255, 253, 240, 0.72);
+  border: 1px solid rgba(210, 200, 175, 0.55);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* Shared Admin Classes harmonized with Folio Tactile Theme */
+.card {
+  background-color: #faf7ef;
+  border: 1px solid #dad3c5;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(42, 28, 18, 0.05), 0 10px 24px -14px rgba(42, 28, 18, 0.1);
+}
+
+.input {
+  width: 100%;
+  min-height: 2.6rem;
+  border-radius: 10px;
+  border: 1px solid #d4ccbd;
+  background: #f3efe4;
+  padding: 0.55rem 0.9rem;
+  color: #261c17;
+  font-size: 0.875rem;
+  outline: none;
+  transition: all 150ms ease;
+}
+
+.input:focus {
+  background: #ffffff;
+  border-color: #2d5a3c;
+  box-shadow: 0 0 0 3px rgba(45, 90, 60, 0.14);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #356947 0%, #274f35 100%);
+  color: #faf7f0;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: 0.55rem 1.15rem;
+  border: 1px solid #1e3e29;
+  box-shadow: 0 2px 0 #193522, 0 4px 10px -4px rgba(25, 53, 34, 0.45);
+  transition: all 150ms ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(180deg, #3d7751 0%, #2c593c 100%);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 10px;
+  background: #f6f2e7;
+  color: #36271f;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: 0.55rem 1.15rem;
+  border: 1px solid #cfc7b6;
+  box-shadow: 0 1px 2px rgba(42, 28, 18, 0.08);
+  transition: all 150ms ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #ffffff;
+  border-color: #b7ad99;
+}
+
+.badge-paid,
+.badge-delivered {
+  background: #e1f0e5;
+  color: #215232;
+  border: 1px solid #b9dac3;
+}
+
+.badge-pending {
+  background: #fdf0d2;
+  color: #8c5311;
+  border: 1px solid #ebd094;
+}
+
+.badge-shipped {
+  background: #e2ecf8;
+  color: #1e4b85;
+  border: 1px solid #bdd2ed;
+}
+
+.badge-failed,
+.badge-cancelled {
+  background: #fbe3e4;
+  color: #9e2228;
+  border: 1px solid #eabec1;
+}

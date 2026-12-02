@@ -21,10 +21,17 @@ export async function apiRequest(path, options = {}) {
     ...options.headers,
   };
 
-  const response = await fetch(`${API_URL}${path}`, {
-    ...options,
-    headers,
-  });
+  let response;
+  try {
+    response = await fetch(`${API_URL}${path}`, {
+      ...options,
+      headers,
+    });
+  } catch {
+    throw new Error(
+      `Cannot connect to API server (${API_URL}). Please make sure the backend server is running.`
+    );
+  }
 
   const data = await response.json().catch(() => ({}));
 
